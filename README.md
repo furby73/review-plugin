@@ -14,6 +14,11 @@ AI review of selected text with Gemini API
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
 
+## Demo 
+https://github.com/user-attachments/assets/0eb8d31f-f36d-4e1e-b631-e04dea28e21a
+
+
+
 ---
 Plugin based on the [IntelliJ Platform Plugin Template][template].
 
