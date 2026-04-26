@@ -1,15 +1,17 @@
-<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.furby73.reviewplugin</id>
-    <name>review-plugin</name>
+    <name>AI Review</name>
     <vendor>furby73</vendor>
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
+    <actions>
+        <action id="com.github.furby73.reviewplugin.actions.ReviewCodeAction"
+                class="com.github.furby73.reviewplugin.actions.ReviewCodeAction"
+                text="Review Code with AI"
+                description="Sends selected code to AI for review">
 
-    <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.furby73.reviewplugin.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.furby73.reviewplugin.startup.MyProjectActivity" />
-    </extensions>
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
 </idea-plugin>
