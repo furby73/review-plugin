@@ -1,8 +1,9 @@
 <idea-plugin>
     <id>com.github.furby73.reviewplugin</id>
-    <name>AI Review</name>
+    <name>AI Code Reviewer</name>
     <vendor>furby73</vendor>
 
+    <description>AI review of selected code using the Gemini API.</description>
     <depends>com.intellij.modules.platform</depends>
 
     <actions>
