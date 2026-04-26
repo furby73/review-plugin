@@ -12,8 +12,9 @@ repositories {
     }
 }
 
-dependencies {
+dependencies {  
     testImplementation("junit:junit:4.13.2")
+    implementation("com.google.code.gson:gson:2.10.1")
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension
     intellijPlatform {
